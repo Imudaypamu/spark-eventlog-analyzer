@@ -1,0 +1,31 @@
+{
+  "name": "spark-eventlog-analyzer",
+  "displayName": "Spark Event Log Analyzer",
+  "description": "Spark History Server in your editor: analyze Spark event logs from EMR, Glue, Databricks or on-prem. Stage timeline, data skew, spill, GC, lost executors, utilisation and tuning advice.",
+  "version": "1.0.0",
+  "publisher": "imudaypamu",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": { "color": "#6a4ce2", "theme": "dark" },
+  "repository": { "type": "git", "url": "https://github.com/Imudaypamu/spark-eventlog-analyzer.git" },
+  "bugs": { "url": "https://github.com/Imudaypamu/spark-eventlog-analyzer/issues" },
+  "homepage": "https://github.com/Imudaypamu/spark-eventlog-analyzer#readme",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Visualization", "Data Science", "Other"],
+  "keywords": ["spark", "event log", "history server", "emr", "aws glue", "databricks", "performance", "skew", "tuning", "pyspark"],
+  "main": "./extension.js",
+  "activationEvents": ["onStartupFinished"],
+  "contributes": {
+    "commands": [
+      { "command": "sparkEventLog.open", "title": "Analyze Event Log…", "category": "Spark Event Log", "icon": "$(flame)" },
+      { "command": "sparkEventLog.openSample", "title": "Open Sample Event Log", "category": "Spark Event Log" },
+      { "command": "sparkEventLog.openRecent", "title": "Open Recent Event Log…", "category": "Spark Event Log" }
+    ],
+    "menus": {
+      "explorer/context": [
+        { "command": "sparkEventLog.open", "group": "z_spark@2" }
+      ]
+    }
+  },
+  "scripts": { "test": "node test/run.js", "package": "npx @vscode/vsce package" }
+}
