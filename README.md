@@ -6,6 +6,8 @@
 
 > "Why did last night's job take 3 hours?" One stage had a 10× skewed task that spilled 1.4 GB, and an executor was killed for exceeding memory. Now you know in 5 seconds.
 
+© 2026 Imudaypamu · Source: [github.com/Imudaypamu/spark-eventlog-analyzer](https://github.com/Imudaypamu/spark-eventlog-analyzer)
+
 ---
 
 ## Features
@@ -117,5 +119,5 @@ Workflow: `feature/*` → `develop` → `release` → `main` (tagged `vX.Y.Z`).
 
 ## License
 
-[MIT](LICENSE) © Imudaypamu
+[MIT](LICENSE) · © 2026 Imudaypamu · Source: [github.com/Imudaypamu/spark-eventlog-analyzer](https://github.com/Imudaypamu/spark-eventlog-analyzer)
 <!-- common:end -->
